@@ -27,8 +27,8 @@ belt login                          # authenticate
 belt me                             # check who you are
 belt balance                        # check credits
 
-belt suggest "image generation"     # find apps, skills, knowledge
-belt app store --category video     # browse by category
+belt suggest "turn this photo into a video"   # start here: finds the app, skill, knowledge or connector + exact command
+belt app list --category video      # browse by category (image, video, audio, text, chat, 3d, other)
 belt app get reve/create            # see schema + pricing
 belt app sample reve/create --save input.json  # generate sample input
 belt app run reve/create --input input.json    # run it
@@ -41,9 +41,9 @@ belt app run reve/create --input input.json    # run it
 run hundreds of ai apps — image generation, video, audio, llms, search, 3d, and more.
 
 ```bash
-belt app store                          # browse the app store
-belt app store --category image         # filter by category
-belt app store search "video"           # search
+belt app list                           # browse apps
+belt app list --category image          # filter by category
+belt app search "video"                 # search
 belt app get <namespace/name>           # app details + schema + pricing
 
 belt app sample <namespace/name>        # generate sample input
@@ -130,7 +130,6 @@ all list commands support `--json`:
 
 ```bash
 belt app list --json
-belt app store --json
 belt task list --json
 belt knowledge list --json
 belt skill list --json
@@ -183,6 +182,7 @@ granular: `suggest_disabled` (no prompt matching) · `knowledge_disabled` (no se
 | `INFSH_API_KEY` | api key (overrides login config) |
 | `BELT_NO_UPDATE_CHECK` | disable automatic update checks |
 | `BELT_NO_HOOKS` | disable all plugin hooks |
+| `BELT_NO_SKILL_SYNC` | do not install or refresh the belt skill for detected agents |
 
 ## why belt
 
