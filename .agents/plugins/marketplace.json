@@ -1,0 +1,20 @@
+{
+  "name": "maku-ai",
+  "interface": {
+    "displayName": "Maku"
+  },
+  "plugins": [
+    {
+      "name": "maku",
+      "description": "Maku: AI apps, connected accounts, team skills and knowledge for your agent, through the maku CLI.",
+      "source": {
+        "source": "local",
+        "path": "./plugins/maku"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

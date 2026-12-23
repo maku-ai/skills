@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "maku": {
+      "type": "http",
+      "url": "https://api.inference.sh/mcp"
+    }
+  }
+}

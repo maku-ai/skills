@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "pre_user_prompt": [
+      {
+        "command": "maku plugin hook user-prompt-submit"
+      }
+    ],
+    "post_run_command": [
+      {
+        "command": "maku plugin hook post-tool-use"
+      }
+    ],
+    "post_cascade_response": [
+      {
+        "command": "maku plugin hook stop"
+      }
+    ]
+  }
+}

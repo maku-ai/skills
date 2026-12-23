@@ -1,0 +1,18 @@
+name: Mirror sync
+
+# plugins/maku/, plugins/maku-cursor/ and cli/SKILL.md are hand-maintained
+# copies. Editing one side without the other leaves one entry point serving
+# stale content.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify every copy matches its source
+        run: ./.github/scripts/check-mirror.sh
