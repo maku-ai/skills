@@ -1,0 +1,8 @@
+{
+  "name": "maku",
+  "version": "2.0.0",
+  "description": "Maku: AI apps, connected accounts, team skills and knowledge for your agent, through the maku CLI.",
+  "author": "Maku",
+  "context": [],
+  "tools": []
+}

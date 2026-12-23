@@ -1,0 +1,10 @@
+hooks:
+  pre_llm_call:
+    - command: maku plugin hook user-prompt-submit
+      timeout: 10
+  post_tool_call:
+    - command: maku plugin hook post-tool-use
+      timeout: 10
+  on_session_end:
+    - command: maku plugin hook stop
+      timeout: 60

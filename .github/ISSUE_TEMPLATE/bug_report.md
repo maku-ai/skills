@@ -1,15 +1,15 @@
 ---
 name: bug report
-about: report a bug with belt cli
+about: report a bug with maku cli
 title: ''
 labels: bug
 assignees: ''
 ---
 
-**belt version**
+**maku version**
 
 ```
-belt version
+maku version
 ```
 
 **os / arch**
@@ -27,7 +27,7 @@ what should have happened instead.
 **steps to reproduce**
 
 ```bash
-belt ...
+maku ...
 ```
 
 **additional context**

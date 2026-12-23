@@ -1,0 +1,31 @@
+{
+  "name": "maku",
+  "version": "2.0.0",
+  "description": "Maku: AI apps, connected accounts, team skills and knowledge for your agent, through the maku CLI.",
+  "author": {
+    "name": "Maku",
+    "email": "hello@inference.sh"
+  },
+  "homepage": "https://maku.ai",
+  "repository": "https://github.com/maku-ai/skills",
+  "license": "MIT",
+  "keywords": [
+    "maku",
+    "skills",
+    "knowledge",
+    "registry",
+    "ai",
+    "agents",
+    "inference"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/codex.json",
+  "interface": {
+    "displayName": "Maku",
+    "shortDescription": "Hundreds of AI apps, a skills registry and cross-session memory",
+    "developerName": "Maku",
+    "category": "Productivity",
+    "websiteURL": "https://maku.ai",
+    "brandColor": "#000000"
+  }
+}

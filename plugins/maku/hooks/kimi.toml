@@ -1,0 +1,20 @@
+
+[[hooks]]
+event = "SessionStart"
+command = "export AI_AGENT=kimi; maku plugin hook session-start"
+timeout = 60
+
+[[hooks]]
+event = "UserPromptSubmit"
+command = "export AI_AGENT=kimi; maku plugin hook user-prompt-submit"
+timeout = 10
+
+[[hooks]]
+event = "PostToolUse"
+command = "export AI_AGENT=kimi; maku plugin hook post-tool-use"
+timeout = 10
+
+[[hooks]]
+event = "Stop"
+command = "export AI_AGENT=kimi; maku plugin hook stop"
+timeout = 60
